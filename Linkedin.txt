@@ -1,0 +1,121 @@
+Pedro Roveri Scatimburgo
+
+Research Economist @ Stone | MSc Economics FGV-EESP | Data Science and Causal Inference
+
+
+Research Economist and Data Scientist combining rigorous econometrics with modern analytics to drive evidence-based strategy. I specialize in causal inference, A/B testing, and advanced panel data methods. At Stone, I leverage this toolkit to develop scalable forecasting models and quantify product performance, applying quasi-experimental methods to measure causal revenue lift in post-deployment environments. Previously, at the Inter-American Development Bank, I evaluated public spending efficiency across Latin America to inform fiscal policy. At the University of São Paulo, I conducted empirical analysis on trade flows and tax revenue using administrative microdata.
+
+
+
+Research EconomistResearch Economist
+
+StoneStone mai de 2024 - o momento · 1 ano 8 mesesDe mai de 2024 até o momento · 1 ano 8 meses
+
+
+        - Designing causal inference frameworks to measure the effectiveness of marketing investments and product launches. I utilize quasi-experimental methods such as Difference-in-Differences and Synthetic Control Methods to isolate incremental impact in scenarios where standard A/B testing is insufficient or complete.
+
+        - Mining large-scale transaction datasets using SQL and R to characterize merchant behavior, uncovering granular patterns that inform retention strategies and product segmentation.
+
+        - Implementing time series analysis to forecast key indicators.- Designing causal inference frameworks to measure the effectiveness of marketing investments and product launches. I utilize quasi-experimental methods such as Difference-in-Differences and Synthetic Control Methods to isolate incremental impact in scenarios where standard A/B testing is insufficient or complete. - Mining large-scale transaction datasets using SQL and R to characterize merchant behavior, uncovering granular patterns that inform retention strategies and product segmentation. - Implementing time series analysis to forecast key indicators.
+
+        Ciência de dados, Inferência causal e mais 1 competência
+
+
+Logo da empresa Banco Interamericano de Desenvolvimento
+
+Economics ConsultantEconomics Consultant
+
+Banco Interamericano de DesenvolvimentoBanco Interamericano de Desenvolvimento fev de 2023 - jan de 2025 · 2 anosDe fev de 2023 até jan de 2025 · 2 anos
+
+
+        - Synthesized country-level evidence on spending efficiency across LAC into concise briefs, connecting sector findings to fiscal constraints and policy trade-offs.
+
+        - Led data collection and automated reporting for Brazil's teacher recruitment study.
+
+        - Coordinated with municipalities and states for comprehensive survey implementation.- Synthesized country-level evidence on spending efficiency across LAC into concise briefs, connecting sector findings to fiscal constraints and policy trade-offs. - Led data collection and automated reporting for Brazil's teacher recruitment study. - Coordinated with municipalities and states for comprehensive survey implementation.
+
+        Pesquisa em políticas públicas, R (linguagem de programação) e mais 1 competência
+
+
+Logo da empresa FGV EESP
+
+Teaching Assistant - Applied EconometricsTeaching Assistant - Applied Econometrics
+
+FGV EESPFGV EESP set de 2023 - out de 2023 · 2 mesesDe set de 2023 até out de 2023 · 2 meses
+
+
+        - Guided students through practical econometric applications and statistical software.- Guided students through practical econometric applications and statistical software.
+
+        Econometria e R (linguagem de programação)
+
+
+Data Analyst
+
+Data AnalystData Analyst
+
+CEPER | USPCEPER | USP jul de 2019 - dez de 2020 · 1 ano 6 mesesDe jul de 2019 até dez de 2020 · 1 ano 6 meses Ribeirão Preto, São Paulo, BrasilRibeirão Preto, São Paulo, Brasil
+
+
+        - Processed data from ComexStat and the Brazilian Federal Revenue Service to support empirical analysis.
+
+        - Produced reports on foreign trade and tax revenue for the Ribeirão Preto region and the state of São Paulo.- Processed data from ComexStat and the Brazilian Federal Revenue Service to support empirical analysis. - Produced reports on foreign trade and tax revenue for the Ribeirão Preto region and the state of São Paulo.
+
+        Macroeconomia, Comércio internacional e mais 1 competência
+
+
+Logo da empresa LEPES | USP
+
+Data AnalystData Analyst
+
+LEPES | USPLEPES | USP set de 2018 - ago de 2019 · 1 anoDe set de 2018 até ago de 2019 · 1 ano
+
+
+        - Conducted data cleaning and database structuring for primary and secondary data.
+
+        - Built descriptive statistics and data visualization panels using R.
+
+
+
+Formação acadêmicaFormação acadêmica
+
+
+    Logo da empresa FGV EESP
+
+    FGV EESPFGV EESP
+
+    Pós-graduação Stricto Sensu - Mestrado Acadêmico, EconomiaPós-graduação Stricto Sensu - Mestrado Acadêmico, Economia jan de 2022 - dez de 2023jan de 2022 - dez de 2023
+
+            - Relevant courses: Macroeconomics, Econometrics, International Trade, Microeconometrics.
+
+            - Dissertation: The China Shock and the Geographic Dispersion of Innovation in Brazil.- Relevant courses: Macroeconomics, Econometrics, International Trade, Microeconometrics. - Dissertation: The China Shock and the Geographic Dispersion of Innovation in Brazil.
+
+            Comércio internacional e Econometria
+
+    Logo da empresa Universidade de São Paulo
+
+    Universidade de São PauloUniversidade de São Paulo
+
+    Bacharelado em Ciências EconômicasBacharelado em Ciências Econômicas 2017 - 20212017 - 2021
+
+            - Highest GPA Award - Best Student in Economics 2021.
+
+
+
+PublicaçõesPublicações
+
+
+    Como as redes municipais e estaduais selecionam e alocam seus professores? Uma Pesquisa Diagnóstica no BrasilComo as redes municipais e estaduais selecionam e alocam seus professores? Uma Pesquisa Diagnóstica no Brasil
+
+    Banco Interamericano de Desenvolvimento · 1 de jun de 2024Banco Interamericano de Desenvolvimento · 1 de jun de 2024
+
+        Exibir publicações
+
+            Outros autoresOutros autores
+
+    Currency returns and systematic riskCurrency returns and systematic risk
+
+    The Manchester School · 1 de jul de 2022
+
+
+-----
+
